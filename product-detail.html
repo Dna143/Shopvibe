@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail - ShopVibe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <script>
+    tailwind.config = { content: ["./**/*.{html,js}"] }
+  </script>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="index.html" class="text-3xl font-bold text-purple-600">ShopVibe</a>
+      <div class="flex items-center gap-8 text-lg">
+        <a href="shop.html" class="hover:text-purple-600">Shop</a>
+        <a href="categories.html" class="hover:text-purple-600">Categories</a>
+        <a href="cart.html" class="flex items-center gap-2 hover:text-purple-600">
+          <i class="fas fa-shopping-cart text-xl"></i>
+          <span id="cart-count" class="bg-purple-600 text-white text-sm w-6 h-6 flex items-center justify-center rounded-full">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <a href="shop.html" class="text-purple-600 hover:underline mb-8 inline-block">← Back to Shop</a>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <!-- Left: Image -->
+      <div>
+        <img id="detail-image" src="" 
+             class="w-full rounded-3xl shadow-xl">
+      </div>
+
+      <!-- Right: Details -->
+      <div>
+        <p id="detail-category" class="text-purple-600 font-medium uppercase tracking-widest"></p>
+        <h1 id="detail-name" class="text-4xl font-bold mt-3 mb-4"></h1>
+        <p id="detail-price" class="text-4xl font-bold text-purple-600"></p>
+
+        <div class="my-8 border-t border-b py-6">
+          <p class="text-gray-600 leading-relaxed">
+            Premium quality product. Free delivery across India. 1 year warranty. 
+            Easy 30 days return policy.
+          </p>
+        </div>
+
+        <button onclick="addToCartFromDetail()" 
+                class="w-full bg-purple-600 text-white py-5 rounded-2xl text-xl font-semibold hover:bg-purple-700 transition">
+          Add to Cart
+        </button>
+
+        <button onclick="alert('Added to Wishlist ❤️')" 
+                class="w-full mt-4 border border-gray-300 py-5 rounded-2xl text-xl font-semibold hover:bg-gray-100">
+          ❤️ Add to Wishlist
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories - ShopVibe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <script>tailwind.config = { content: ["./**/*.{html,js}"] }</script>
+</head>
+<body class="bg-gray-50">
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="index.html" class="text-3xl font-bold text-purple-600">ShopVibe</a>
+      <div class="flex items-center gap-8 text-lg">
+        <a href="shop.html" class="hover:text-purple-600">Shop</a>
+        <a href="categories.html" class="text-purple-600 font-semibold">Categories</a>
+        <a href="cart.html" class="flex items-center gap-2 hover:text-purple-600">
+          <i class="fas fa-shopping-cart text-xl"></i>
+          <span id="cart-count" class="bg-purple-600 text-white text-sm w-6 h-6 flex items-center justify-center rounded-full">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <h1 class="text-5xl font-bold mb-4">Categories</h1>
+    <p class="text-gray-600 text-xl mb-12">Explore our wide range of products</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div onclick="filterByCategory('electronics')" class="group cursor-pointer">
+        <img src="https://picsum.photos/id/20/600/400" class="w-full h-80 object-cover rounded-3xl shadow-lg group-hover:scale-105 transition">
+        <h3 class="text-2xl font-bold text-center mt-6">Electronics</h3>
+      </div>
+
+      <div onclick="filterByCategory('fashion')" class="group cursor-pointer">
+        <img src="https://picsum.photos/id/21/600/400" class="w-full h-80 object-cover rounded-3xl shadow-lg group-hover:scale-105 transition">
+        <h3 class="text-2xl font-bold text-center mt-6">Fashion</h3>
+      </div>
+
+      <div onclick="filterByCategory('home')" class="group cursor-pointer">
+        <img src="https://picsum.photos/id/106/600/400" class="w-full h-80 object-cover rounded-3xl shadow-lg group-hover:scale-105 transition">
+        <h3 class="text-2xl font-bold text-center mt-6">Home & Kitchen</h3>
+      </div>
+
+      <div onclick="filterByCategory('beauty')" class="group cursor-pointer">
+        <img src="https://picsum.photos/id/64/600/400" class="w-full h-80 object-cover rounded-3xl shadow-lg group-hover:scale-105 transition">
+        <h3 class="text-2xl font-bold text-center mt-6">Beauty & Care</h3>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

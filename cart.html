@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - ShopVibe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-50">
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-3xl font-bold text-purple-600">ShopVibe</h1>
+      <a href="shop.html" class="text-lg font-medium hover:text-purple-600">← Continue Shopping</a>
+    </div>
+  </nav>
+
+  <div class="max-w-7xl mx-auto px-6 py-10">
+    <h1 class="text-4xl font-bold mb-8">Your Shopping Cart</h1>
+    
+    <div id="cart-items" class="space-y-6 mb-10">
+      <!-- Filled by JavaScript -->
+    </div>
+
+    <div class="border-t pt-8">
+      <div class="flex justify-between items-center text-3xl font-bold">
+        <span>Total:</span>
+        <span id="total-amount" class="text-purple-600">₹0</span>
+      </div>
+      
+      <button onclick="placeOrder()" 
+              class="w-full mt-8 bg-green-600 hover:bg-green-700 text-white py-6 text-xl font-semibold rounded-3xl transition">
+        Place Order
+      </button>
+    </div>
+  </div>
+</body>
+</html>

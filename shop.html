@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - ShopVibe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-50">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-3xl font-bold text-purple-600">ShopVibe</h1>
+      <div class="hidden md:flex space-x-8 text-lg">
+        <a href="index.html" class="hover:text-purple-600">Home</a>
+        <a href="shop.html" class="hover:text-purple-600">Shop</a>
+      </div>
+      <div onclick="window.location.href='cart.html'" class="relative cursor-pointer text-2xl">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-7xl mx-auto px-6 py-8">
+    <h1 class="text-4xl font-bold mb-8">All Products</h1>
+
+    <div class="flex flex-col md:flex-row gap-4 mb-8">
+      <input type="text" id="search" placeholder="Search products..." 
+             class="border border-gray-300 px-5 py-3 rounded-2xl w-full md:w-96 focus:outline-none focus:border-purple-500"
+             onkeyup="filterProducts()">
+      
+      <select id="category" onchange="filterProducts()" 
+              class="border border-gray-300 px-5 py-3 rounded-2xl focus:outline-none focus:border-purple-500">
+        <option value="">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="home">Home & Kitchen</option>
+        <option value="beauty">Beauty</option>
+      </select>
+    </div>
+
+    <div id="products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <!-- Filled by JavaScript -->
+    </div>
+  </div>
+</body>
+</html>
